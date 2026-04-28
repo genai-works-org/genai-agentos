@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/genai-works-org-genai-agentos-badge.png)](https://mseep.ai/app/genai-works-org-genai-agentos)
+
 # 🐍 GenAI Agents Infrastructure
 
 This repository provides the complete infrastructure for running GenAI agents, including:
